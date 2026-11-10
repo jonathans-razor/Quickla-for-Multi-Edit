@@ -8408,11 +8408,15 @@ str fp = "Run chrome.";
 //;
 
 void
-@analyze_individual_stock
+@analyze_individual_stock(str sc = parse_str('/1=', mparm_str))
 {
 str fp = "Analysze individual stock.";
+// lu: Nov-10-2026
 // lu: Sep-11-2026
-str sc = @get_subject_or_selected_text;
+if(sc == '')
+{
+  sc = @get_subject_or_selected_text;
+}
 @search_yahoo_finance(sc);
 @say(fp);
 }
