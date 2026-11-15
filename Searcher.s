@@ -2603,6 +2603,22 @@ URL += '&search_type=&aq=f';
 //;;
 
 void
+@search_google_with_suffix_26(str sc = parse_str('/1=', mparm_str))
+{
+str fp = 'What is the injury status of [blank]?';
+// lu: Nov-15-2026
+@header;
+@bol;
+str question = 'What is the injury status of ' + @hc_subject + '?';
+@search_google_main(0, 2, question);
+@footer;
+}
+
+
+
+//;;
+
+void
 @search_google_with_suffix_25(str sc = parse_str('/1=', mparm_str))
 {
 str fp = 'Why is [blank] called that?';
