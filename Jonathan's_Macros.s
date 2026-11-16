@@ -380,11 +380,13 @@ str fp = 'Add CMAC stub for a bare bones macro.';
 
 str so;
 
+@header;
+
 if(sc == '')
 {
   rm("@open_file_with_writability /fn=" + get_environment('savannah') +
     "\\cmac\\Quickla-for-Multi-Edit\\\Jonathan's_Macros.s");
-  eof;
+  @find_lc('efjm');
 }
 else
 {
@@ -425,6 +427,7 @@ up;
 @seek('q');
 up;
 @bol;
+@footer;
 @say(fp);
 }
 
@@ -8439,6 +8442,26 @@ text('What is the opposite of ');
 text('?');
 @execute_code_word_line;
 
+@say(fp);
+}
+
+
+
+//;
+
+void
+@move_bullet_to_rfcomlog
+{
+str fp = "x";
+// lu: Nov-15-2026
+
+@header;
+@cut_bullet;
+@find_lc('rfcomlog');
+@add_bullet_below;
+@add_text_date;
+@paste_after_with_subbullet;
+@footer;
 @say(fp);
 }
 
