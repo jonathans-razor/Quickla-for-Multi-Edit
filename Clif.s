@@ -3504,7 +3504,7 @@ if(@contains(sc, ' vs '))
   @restore_column;
   return();
 }
-else if(@contains(sc, ' ht '))
+else if(@contains(sc, ' to ')) // (!-to)
 {
   @directions_from_blank_to_blank;
   @restore_column;
