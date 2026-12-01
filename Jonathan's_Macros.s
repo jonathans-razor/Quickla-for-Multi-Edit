@@ -1230,6 +1230,7 @@ else
 
 text(Date_Stamp);
 text('  ' + Number_of_Lines_in_File + '  ' + File_Size + '  ' + Number_of_Rubrics);
+text('  From ' + get_environment("computername") + '.');
 
 @say(fp);
 }
