@@ -3213,8 +3213,6 @@ rv = @anatomize_clif(0, fp);
 
 operation_Outcome = fp;
 
-//@say(fp);
-
 return(rv);
 }
 
@@ -4625,6 +4623,10 @@ else
 if(show_outer_status_message == true)
 {
   @say(sm);
+  if(sm == '')
+  {
+    @say('SM message is blank. LC may not have been found. - Dec-7-2026.8');
+  }
 }
 else
 {

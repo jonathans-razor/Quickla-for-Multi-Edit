@@ -8468,4 +8468,17 @@ str fp = "x";
 
 
 
+//;
+
+void
+@open_folder(str lc = parse_str('/1=', mparm_str))
+{
+str fp = "Open folder.";
+// lu: Dec-7-2026
+@run_razor_3('of.' + lc);
+@say(fp);
+}
+
+
+
 //; (!efjm)

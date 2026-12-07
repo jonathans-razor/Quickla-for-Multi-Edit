@@ -20,6 +20,7 @@ prototype Clif
   void @repeat_command();
   void @run_razor(str sc);
   void @run_rzr_line(str sc);
+  void @run_razor_3(str razor_string);
   int  @rubric_contains_1way_string();
   int  @run_clif_under_cursor(str &operation_outcome);
   void @run_clif_internally(str lc);
