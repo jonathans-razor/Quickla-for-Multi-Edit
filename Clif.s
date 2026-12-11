@@ -3075,6 +3075,7 @@ str fp = "Run open CBF.";
 
 if(sc == '')
 {
+  // This is where razor code knows it's in a batch file. Dec-10-2026
   if(@hc_subject == '_')
   {
     down;
@@ -3518,6 +3519,7 @@ str Operation_Outcome;
 
 @run_clif_under_cursor(Operation_Outcome);
 
+
 if(@contains(operation_outcome, 'not an executable'))
 {
   if(@first_5_characters_is_month)
@@ -3526,12 +3528,13 @@ if(@contains(operation_outcome, 'not an executable'))
   }
   else
   {
-    // (!setr2)
-    @search_google_liberally(''); 
+    // Semicolon trick (!-setr)
+    // This code is not being reached is the problem I think. Dec-10-2026
+    // The problem was the ancient one, i.e. the 'rfcwl' becoming corrupt. (!-setr)
+    @search_google_main(0, 0, '');
   }
   return();
 }
-
 //@say(fp + ' ' + Operation_Outcome);
 }
 
@@ -4606,7 +4609,7 @@ if(return_home)
   @go_to_column(initial_column_number);
 }
 
-if(text_Is_Selected)
+if(text_is_selected)
 {
   @load_highlighted_text;
 }
@@ -4620,16 +4623,17 @@ else
   @footer;
 }
 
+//@say('Dec-10-2026.3');
+//@say('Dec-10-2026.4');
+//@say('Dec-10-2026.5');
+//@say('Dec-10-2026.6');
 if(show_outer_status_message == true)
 {
   @say(sm);
-  if(sm == '')
-  {
-    @say('SM message is blank. LC may not have been found. - Dec-7-2026.8');
-  }
 }
 else
 {
+//  @search_google_liberally('');
   // Apr-1-2015: I commented this out so the pass-through lcs would show their own
   // status messages.
   // @say(global_str('inner_status_message'));
