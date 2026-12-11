@@ -4623,13 +4623,15 @@ else
   @footer;
 }
 
-//@say('Dec-10-2026.3');
-//@say('Dec-10-2026.4');
-//@say('Dec-10-2026.5');
-//@say('Dec-10-2026.6');
 if(show_outer_status_message == true)
 {
-  @say(sm);
+  if(sm == '')
+  {
+    @say('LC apparently not found. Dec-11-2026');
+  } else {
+    @say(sm);
+  }
+  
 }
 else
 {
