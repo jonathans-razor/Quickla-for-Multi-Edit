@@ -3848,7 +3848,7 @@ switch(lc)
     text('rzr ');
     break;
   case 'rfshon':
-  case 'shon':
+  case 'shon': // (!-shon)
     @add_bullet_below;
     @add_text_date;
     @paste_with_wikipedia_format;
