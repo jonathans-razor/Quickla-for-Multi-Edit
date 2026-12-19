@@ -2603,6 +2603,22 @@ URL += '&search_type=&aq=f';
 //;;
 
 void
+@search_google_with_suffix_28(str sc = parse_str('/1=', mparm_str))
+{
+str fp = 'What is the gist of [blank]?';
+// lu: Dec-19-2026
+@header;
+@bol;
+str question = 'What is the gist of ' + @hc_subject + '?';
+@search_google_main(0, 2, question);
+@footer;
+}
+
+
+
+//;;
+
+void
 @search_google_with_suffix_27(str sc = parse_str('/1=', mparm_str))
 {
 str fp = 'What is the etymology of [blank]?';
