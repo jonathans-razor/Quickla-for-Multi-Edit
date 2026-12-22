@@ -2690,7 +2690,7 @@ str fp = '[blank] record.';
 @header;
 @bol;
 str question = @hc_subject + ' record';
-@search_google_main(0, 2, question);
+@search_google_main(0, 7, question);
 @footer;
 }
 
