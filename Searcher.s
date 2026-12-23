@@ -2596,7 +2596,39 @@ URL += '&search_type=&aq=f';
 
 
 
-//;+ Search Google With App Family
+//;+ Google Canned Searches (!-gcs)
+
+
+
+//;;
+
+void
+@gcs_02(str sc = parse_str('/1=', mparm_str))
+{
+str fp = "In ai terminology, what does '[blank]' mean?";
+// lu: Dec-22-2026
+@header;
+@bol;
+str question = "In ai terminology, what does '" + @hc_subject + "' mean?";
+@search_google_main(0, 2, question);
+@footer;
+}
+
+
+
+//;;
+
+void
+@gcs_01(str sc = parse_str('/1=', mparm_str))
+{
+str fp = "In poker terminology, what does '[blank]' mean?";
+// lu: Dec-22-2026
+@header;
+@bol;
+str question = "In poker terminology, what does '" + @hc_subject + "' mean?";
+@search_google_main(0, 2, question);
+@footer;
+}
 
 
 
