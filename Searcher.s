@@ -2603,6 +2603,38 @@ URL += '&search_type=&aq=f';
 //;;
 
 void
+@gcs_04(str sc = parse_str('/1=', mparm_str))
+{
+str fp = "Are the '[blank]' still in the hunt?";
+// lu: Dec-29-2026
+@header;
+@bol;
+str question = "Are the '" + @hc_subject + "' still in the hunt?";
+@search_google_main(0, 2, question);
+@footer;
+}
+
+
+
+//;;
+
+void
+@gcs_03(str sc = parse_str('/1=', mparm_str))
+{
+str fp = "In nfl terminology, what does '[blank]' mean?";
+// lu: Dec-29-2026
+@header;
+@bol;
+str question = "In nfl terminology, what does '" + @hc_subject + "' mean?";
+@search_google_main(0, 2, question);
+@footer;
+}
+
+
+
+//;;
+
+void
 @gcs_02(str sc = parse_str('/1=', mparm_str))
 {
 str fp = "In ai terminology, what does '[blank]' mean?";
