@@ -8468,14 +8468,31 @@ str fp = "x";
 
 
 
-//;
+//;+ Batch Parallelism Style (!bps, !-bps)
+
+
+
+//;;
 
 void
-@open_folder(str lc = parse_str('/1=', mparm_str))
+@open_folder_bps(str lc = parse_str('/1=', mparm_str))
 {
 str fp = "Open folder.";
 // lu: Dec-7-2026
 @run_razor_3('of.' + lc);
+@say(fp);
+}
+
+
+
+//;;
+
+void
+@google_sheets_bps(str lc = parse_str('/1=', mparm_str))
+{
+str fp = "Google sheets.";
+// lu: Dec-28-2026
+@run_razor_3('gs.' + lc);
 @say(fp);
 }
 
