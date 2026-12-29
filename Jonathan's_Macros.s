@@ -8475,6 +8475,19 @@ str fp = "x";
 //;;
 
 void
+@edit_bps(str lc = parse_str('/1=', mparm_str))
+{
+str fp = "Open folder.";
+// lu: Dec-28-2026
+@run_razor_3('e.' + lc);
+@say(fp);
+}
+
+
+
+//;;
+
+void
 @open_folder_bps(str lc = parse_str('/1=', mparm_str))
 {
 str fp = "Open folder.";
